@@ -1,6 +1,3 @@
-# weather-platform-app
-A reactive Spring Boot microservices-based Weather Platform using WebClient, Spring WebFlux, and API Gateway for scalable weather data aggregation.
-
 # 🌦️ Weather Platform App
 
 A **reactive microservices-based weather backend system** built using Spring Boot and Spring WebFlux.  
