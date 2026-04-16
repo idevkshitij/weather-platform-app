@@ -1,6 +1,8 @@
 spring:
   application:
     name: weather-service
+server:
+   port: 8081
 
 weather:
    api:
